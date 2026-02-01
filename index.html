@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="Css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="title">
+                <img src="Images/logo.png" alt="logo">
+                <p>Weather Now</p>
+            </div>
+            <div class="setting">
+                <img src="Images/setting.png" alt="setting">
+                <select>
+                    <option value="c">Units: °C</option>
+                    <option value="f">Units: °F</option>
+                </select>
+            </div>
+        </header>
+
+        <section>
+            <h1>How's the sky looking today?</h1>
+            <div class="search">
+                <div class="search-box">
+                    <img src="Images/search-icon.png" alt="search">
+                    <input type="text" placeholder="Search for a place...">
+                </div>
+                <button>Search</button>
+            </div>
+
+            <div class="weather-container">
+                <div class="left-side">
+                    <div class="current-weather">
+                        <div class="current-weather-place">
+                            <h3>Berlin, Germany</h3>
+                            <p>Tuesday, Aug 5, 2025</p>
+                        </div>
+                        <div class="current-weather-degree">
+                            <img src="Images/sun.png" alt="sunny">
+                            <p>20°</p>
+                        </div>
+                    </div>
+
+                    <div class="current-detail">
+                        <div><h3>Feels Like</h3><p>18°</p></div>
+                        <div><h3>Humidity</h3><p>46%</p></div>
+                        <div><h3>Wind</h3><p>14 km/h</p></div>
+                        <div><h3>Precipitation</h3><p>0 mm</p></div>
+                    </div>
+
+                    <h3>Daily Forecast</h3>
+                    <div class="current-days">
+                        <div>
+                            <h4>Tue</h4>
+                            <img src="Images/cloud.png">
+                            <div class="day-range">
+                                <span>20°</span>
+                                <span style="opacity: 0.5;">14°</span>
+                            </div>
+                        </div>
+                        <div>
+                            <h4>Tue</h4>
+                            <img src="Images/sun.png">
+                            <div class="day-range">
+                                <span>20°</span>
+                                <span style="opacity: 0.5;">14°</span>
+                            </div>
+                        </div>
+                        <div>
+                            <h4>Tue</h4>
+                            <img src="Images/cloudy-sun.png">
+                            <div class="day-range">
+                                <span>20°</span>
+                                <span style="opacity: 0.5;">14°</span>
+                            </div>
+                        </div>
+                        <div>
+                            <h4>Tue</h4>
+                            <img src="Images/cloudy-cloud.png">
+                            <div class="day-range">
+                                <span>20°</span>
+                                <span style="opacity: 0.5;">14°</span>
+                            </div>
+                        </div>
+                        <div>
+                            <h4>Tue</h4>
+                            <img src="Images/snow.png">
+                            <div class="day-range">
+                                <span>20°</span>
+                                <span style="opacity: 0.5;">14°</span>
+                            </div>
+                        </div>
+                        <div>
+                            <h4>Tue</h4>
+                            <img src="Images/heavy-rain.png">
+                            <div class="day-range">
+                                <span>20°</span>
+                                <span style="opacity: 0.5;">14°</span>
+                            </div>
+                        </div>
+                        <div>
+                            <h4>Tue</h4>
+                            <img src="Images/humidity.png">
+                            <div class="day-range">
+                                <span>20°</span>
+                                <span style="opacity: 0.5;">12°</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="right-side">
+                    <div class="hour-head">
+                        <h2>Hourly forecast</h2>
+                        <select name="Sunday">
+                            <option value="sat">Saturday</option>
+                            <option value="sun">Sunday</option>
+                            <option value="mon">Monday</option>
+                            <option value="thr">Thirsday</option>
+                            <option value="wen">Wendsday</option>
+                            <option value="tue">Tuesday</option>
+                            <option value="fri">Friday</option>
+                        </select>
+                    </div>
+                    <div class="hour-info">
+                        <div class="info-time">
+                            <img src="Images/cloud.png">
+                            <p>3 PM</p>
+                            <span>16°</span>
+                        </div>
+                        <div class="info-time">
+                            <img src="Images/cloudy-cloud.png">
+                            <p>4 PM</p>
+                            <span>18°</span>
+                        </div>
+                        <div class="info-time">
+                            <img src="Images/humidity.png">
+                            <p>4 PM</p>
+                            <span>20°</span>
+                        </div>
+                        <div class="info-time">
+                            <img src="Images/cloudy-sun.png">
+                            <p>4 PM</p>
+                            <span>21°</span>
+                        </div>
+                        <div class="info-time">
+                            <img src="Images/sun.png">
+                            <p>4 PM</p>
+                            <span>25°</span>
+                        </div>
+                        <div class="info-time">
+                            <img src="Images/cloudy-sun.png">
+                            <p>4 PM</p>
+                            <span>22°</span>
+                        </div>
+                        <div class="info-time">
+                            <img src="Images/heavy-rain.png">
+                            <p>4 PM</p>
+                            <span>16°</span>
+                        </div>
+                        <div class="info-time">
+                            <img src="Images/snow.png">
+                            <p>4 PM</p>
+                            <span>5°</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>

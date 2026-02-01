@@ -1,0 +1,237 @@
+:root {
+    --main-bg: #0b0b1e;
+    --card-bg: #161629;
+    --accent-blue: #3f51f5;
+    --text-white: #ffffff;
+    --text-gray: #9ba1b4;
+    --first-radius: 12px;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--main-bg);
+    color: var(--text-white);
+    padding-bottom: 50px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+header {
+    width: 100%;
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header .title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+    font-weight: bold;
+}
+header .title img{
+    width: 40px;
+}
+header .setting {
+    background: var(--card-bg);
+    padding: 5px 15px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+header .setting img{
+    width: 40px;
+    filter: brightness(1) invert(1);
+}
+header .setting select {
+    background: transparent;
+    border: none;
+    outline: none;
+    padding: 8px;
+    cursor: pointer;
+    color: var(--text-white);
+}
+header .setting select option{
+    color: var(--text-white);
+    background: var(--card-bg);
+}
+section h1 {
+    text-align: center;
+    font-size: 36px;
+    margin: 40px 0;
+}
+section .search {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+.search-box {
+    width: 60%;
+    position: relative;
+}
+section .search-box img {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 20px;
+    opacity: 0.6;
+    filter: brightness(1) invert(1);
+}
+section .search input {
+    width: 100%;
+    height: 55px;
+    padding-left: 50px;
+    border: none;
+    outline: none;
+    border-radius: 12px 0 0 12px;
+    background: var(--card-bg);
+    color: white;
+    font-size: 16px;
+}
+section .search button {
+    height: 55px;
+    padding: 0 30px;
+    background-color: var(--accent-blue);
+    color: white;
+    border: none;
+    border-radius: 0 12px 12px 0;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Weather Layout */
+.weather-container {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.left-side {
+    flex: 2;
+}
+
+.left-side .current-weather {
+    background: linear-gradient(135deg, #3f51f5, #1a237e);
+    padding: 40px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.current-weather-place h3 { font-size: 28px; }
+.current-weather-place p { color: rgba(255,255,255,0.7); }
+
+.current-weather-degree {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.current-weather-degree p { font-size: 70px; font-weight: bold; }
+.current-weather-degree img { width: 60px; }
+
+.current-detail {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.current-detail div {
+    background: var(--card-bg);
+    padding: 20px;
+    border-radius: var(--first-radius);
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+.current-detail div h3 {
+    color: var(--text-gray);
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.current-detail div p { font-size: 24px; font-weight: bold; }
+
+.current-days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.current-days div {
+    background: var(--card-bg);
+    padding: 15px 5px;
+    border-radius: var(--first-radius);
+    text-align: center;
+}
+
+.current-days div img { width: 35px; margin: 10px 0; }
+
+.day-range {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    font-size: 14px;
+}
+
+/* Right Side / Sidebar */
+.right-side {
+    flex: 1;
+    background: var(--card-bg);
+    padding: 25px;
+    border-radius: 20px;
+}
+
+.hour-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.hour-head select {
+    background: #252538;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.info-time {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+.info-time span{
+    margin-left: auto;
+}
+.info-time img { 
+    width: 30px; 
+    margin-right: 10px;
+}
+
+@media (max-width: 992px) {
+    .weather-container { flex-direction: column; }
+    .current-detail { grid-template-columns: repeat(2, 1fr); }
+    .current-days { grid-template-columns: repeat(4, 1fr); }
+}
